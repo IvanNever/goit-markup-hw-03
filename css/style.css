@@ -1,0 +1,195 @@
+body {
+    font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+    color: #434455;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.container {
+    width: 1128px;
+    height: 100%;
+    margin: 0 auto;
+}
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    padding: 24px 0;
+}
+.navigation__list {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin-left: 76px;
+    padding: 0;
+}
+.header-logo {
+    font-size: 18px;
+    font-family: "Raleway", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+.header-logo span {
+    color: #434455;
+}
+.header-logo span:first-child {
+    color: #4D5AE5;
+}
+.contacts {
+    font-style: normal;
+}
+.contacts__item {
+    color: #434455;
+    text-decoration: none;
+}
+.contacts__item:hover, .contacts__item:focus {
+    color: #404BBF;
+}
+.navigation__list-item {
+    font-weight: 500;
+    color: #434455;
+    text-decoration: none;
+}
+.navigation__list-item:hover, .navigation__list-item:focus {
+    color: #404BBF;
+}
+.contacts {
+    margin-left: auto;
+    justify-self: end;
+    display: flex;
+    gap: 40px;
+}
+.hero {
+    height: 600px;
+    background-color: #2E2F42;
+}
+.hero__wrapper {
+    width: 496px;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hero__heading {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 60px;
+    text-align: center;
+}
+.hero__button {
+    width: 169px;
+    height: 56px;
+    background-color: #4D5AE5;
+    border: #4D5AE5;
+    border-radius: 4px;
+    color: #ffffff;
+    box-shadow: 0 4px 4px 0 #00000026;
+    cursor: pointer;
+    font-weight: 500;
+}
+.hero__button:hover, .hero__button:focus {
+    background-color: #404BBF;
+    border: #404BBF;
+}
+.features {
+    padding: 120px 0;
+}
+.features__wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.features__heading {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+.features__text {
+    margin: 8px 0 0;
+}
+.team {
+    background: #F4F4FD;
+    padding: 120px 0;
+}
+.team__heading {
+    margin: 0;
+    font-size: 36px;
+    line-height: 1;
+    font-weight: 700;
+    text-align: center;
+}
+.team__wrapper {
+    margin-top: 72px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.team__card {
+    background-color: #ffffff;
+    border-radius: 0 0 4px 4px;
+    text-align: center;
+}
+.team__name {
+    margin: 32px 0 8px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.team__role {
+    margin: 8px 0 32px;
+}
+.portfolio {
+    padding: 120px 0;
+}
+.portfolio__heading {
+    margin: 0;
+    font-size: 36px;
+    line-height: 1;
+    font-weight: 700;
+    text-align: center;
+}
+.portfolio__wrapper {
+    margin-top: 72px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.portfolio__content {
+    margin-top: -8px;
+    padding: 32px 16px;
+    border-width: 0 1px 1px 1px;
+    border-style: solid;
+    border-color: #E7E9FC;
+}
+.portfolio__name {
+    margin: 0;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1;
+}
+.portfolio__type {
+    margin: 8px 0 0;
+}
+.footer {
+    background: #2E2F42;
+    padding: 100px 0;
+    color: #F4F4FD;
+}
+.footer__logo {
+    font-size: 18px;
+    font-family: "Raleway", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+.footer__logo span {
+    color: #F4F4FD;
+}
+.footer__logo span:first-child {
+    color: #4D5AE5;
+}
+.footer__text {
+    margin: 16px 0 0;
+    width: 264px;
+}
